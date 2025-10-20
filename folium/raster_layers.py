@@ -22,7 +22,7 @@ from six import binary_type, text_type
 ENV = Environment(loader=PackageLoader('folium', 'templates'))
 
 
-class TileLayer(Layer):
+class TileLayer():
     """
     Create a tile layer to append on a Map.
 
